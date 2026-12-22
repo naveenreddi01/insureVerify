@@ -1,0 +1,35 @@
+# --- API / data ---
+fastapi>=0.115
+uvicorn[standard]>=0.32
+pydantic>=2.9
+pydantic-settings>=2.6
+email-validator>=2.2
+python-multipart>=0.0.12
+SQLAlchemy>=2.0.36
+alembic>=1.14
+psycopg[binary]>=3.2
+PyJWT[crypto]>=2.10
+
+# --- AI / agents ---
+langgraph>=0.2.60
+langchain-core>=0.3
+langchain-groq>=0.2
+# langchain-openai>=0.2        # enable for LLM_PROVIDER=openai / azure_openai
+
+# --- Document intelligence ---
+azure-ai-documentintelligence>=1.0.0
+PyMuPDF>=1.24
+opencv-python-headless>=4.10
+Pillow>=11
+numpy>=2.0
+pytesseract>=0.3.13            # optional local OCR fallback; needs the tesseract binary
+
+# --- Vector store (wheels lag behind new Python releases; app degrades gracefully without it) ---
+chromadb>=0.5 ; python_version < "3.14"
+
+# --- Storage ---
+azure-storage-blob>=12.23
+
+# --- Tests ---
+pytest>=8.3
+httpx>=0.27
