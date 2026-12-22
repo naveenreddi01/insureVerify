@@ -1,0 +1,12 @@
+.env
+*.db
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+backend/storage/
+backend/chroma/
+node_modules/
+.next/
+sample_documents/*.pdf
+backend/models/
